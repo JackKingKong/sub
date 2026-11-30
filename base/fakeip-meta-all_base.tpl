@@ -129,7 +129,7 @@ dns:
   fake-ip-range6: 2001:2::1/64
   #核心开启规则感知分流,当访问一个网站，Mihomo会先看你的分流规则，如果规则说它是DIRECT（国内/直连）：Mihomo只会去找direct-nameserver（国内DNS）解析；
   #如果规则说它是PROXY（国外/代理）：Mihomo直接把域名发给远程代理节点，在海外无污染的环境下进行解析；未命中任何规则则使用nameserver解携。
-  respect-rules: true
+  #respect-rules: true
   use-hosts: true
   use-system-hosts: true
   #解析非IP的dns用的dns服务器,只支持纯IP
