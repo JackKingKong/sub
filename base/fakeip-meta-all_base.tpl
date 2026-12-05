@@ -120,6 +120,57 @@ hosts:
   b27f201c-6f90-40e5-9aa9-10f2371a2c2b.zkk30xnw5k.sbs: 9b5a1977-4e9b-47a8-8c59-11de2ce4a882.zkk30xnw5k.sbs
   457a09f5-eebd-4b2f-96cb-beb8ca7e7de4.6pp0rpfo8b.sbs: bd82064a-f54b-4239-b978-5b2e5f6ece9e.6pp0rpfo8b.sbs
   385405cd-d769-4c63-9ee1-f2d1bb591fd2.qrdi55e0ic.sbs: 566a9eae-61bb-4a14-9c18-ecd2c547e224.qrdi55e0ic.sbs
+  #LaoMao
+  ew3875re12.eod6.com: pt1339nl58.eod6.com
+  pb5629zs82.dns9676185.com: qf9452uk77.dns9676185.com
+  cx6029nu22.eod6.com: dr0309cy83.eod6.com
+  yn1032jm91.eod6.com: mq9560nw82.eod6.com
+  eh4270wt24.dns9676185.com: sq1727er15.dns9676185.com
+  wk5846mx30.eod6.com: zb9102gp40.eod6.com
+  mn4268gx30.dns9676185.com: on8569qx85.dns9676185.com
+  vh5684ai07.eod6.com: nk9379vs38.eod6.com
+  ic9667xr23.eod6.com: ux2317mi87.eod6.com
+  wg5111uu11.dns9676185.com: yc3651db01.dns9676185.com
+  ew1568cr93.dns9676185.com: xb4389eu74.dns9676185.com
+  jl0497vf97.eod6.com: of3647ro81.eod6.com
+  zt2964xn72.eod6.com: jp1708so46.eod6.com
+  ch7617qu16.eod6.com: up3231tx29.eod6.com
+  zs3579fw72.dns9676185.com: wu5448au97.dns9676185.com
+  up3353bi43.dns9676185.com: lh9568oy72.dns9676185.com
+  wo7568ca71.dns9676185.com: pe0343cp76.dns9676185.com
+  up3629zx18.dns9676185.com: tv7811xs16.dns9676185.com
+  mj6806pd88.dns9676185.com: rj1136ya03.dns9676185.com
+  fs7580cc72.eod6.com: hy9340cb45.eod6.com
+  ka2807st13.eod6.com: zp9288id79.eod6.com
+  fx8170yy29.eod6.com: rk0639hb81.eod6.com
+  jq8758dz58.dns9676185.com: il0159rs35.dns9676185.com
+  pv1306xa37.eod6.com: qi3210va12.eod6.com
+  eu2692pv74.eod6.com: cy1447fl36.eod6.com
+  wv1600tk08.eod6.com: zu1809ze41.eod6.com
+  vo9846am60.dns9676185.com: pb8173mv61.dns9676185.com
+  kc8305tf16.eod6.com: hn1948wy57.eod6.com
+  gi0050wz54.eod6.com: ec7400su53.eod6.com
+  bi1431wr40.dns9676185.com: vq6329ki40.dns9676185.com
+  jw3852ax32.eod6.com: zz0956mw07.eod6.com
+  jh9432th05.dns9676185.com: nn5885pa21.dns9676185.com
+  oe8101ko53.dns9676185.com: uu1413lu71.dns9676185.com
+  se0947ch30.eod6.com: vi9795su95.eod6.com
+  ty7327ze62.eod6.com: tk6068wy75.eod6.com
+  rh8476wf63.dns9676185.com: es7798qq21.dns9676185.com
+  bi8175qm07.eod6.com: dv8194jj70.eod6.com
+  tp3004zz84.dns9676185.com: am1973uj56.dns9676185.com
+  uc4670wd67.dns9676185.com: um9237ss47.dns9676185.com
+  vx8979kc70.eod6.com: ik8101ry28.eod6.com
+  dz6123eo47.dns9676185.com: fw5266ms21.dns9676185.com
+  ab4745xg59.eod6.com: ws5915pc72.eod6.com
+  vl5186ap33.eod6.com: fq4868zf99.eod6.com
+  zs3889md41.eod6.com: rq4231tp01.eod6.com
+  il2800my89.dns9676185.com: ri4788ks83.dns9676185.com
+  kc9395tt16.dns9676185.com: qv5821mk64.dns9676185.com
+  bu6076yl85.eod6.com: sr3953bc80.eod6.com
+  hm9177nm68.eod6.com: av7621om83.eod6.com
+  mr9925rd18.dns9676185.com: pv2547nx15.dns9676185.com
+  eg6805zr69.dns9676185.com: tu2819fh47.dns9676185.com
 dns:
   enable: true
   ipv6: true
@@ -147,6 +198,10 @@ dns:
      - https://223.5.5.5/dns-query
      - https://1.12.12.12/dns-query
     '+.captive.apple.com,+.msftconnecttest.com,+.connect.rom.miui.com,+.connectivitycheck.gstatic.com,+.connectivitycheck.platform.hicloud.com':
+      - https://223.5.5.5/dns-query
+      - https://1.12.12.12/dns-query
+    #LaoMao
+    '+.eod6.com,+.dns9676185.com':
       - https://223.5.5.5/dns-query
       - https://1.12.12.12/dns-query
     #"+.github.com,+.githubusercontent.com,+.githubassets.com":
@@ -376,6 +431,9 @@ dns:
     - blasphemy4985.com
     - destitute2725.com
     - prolonged3729.com
+    #LaoMao
+    - '+.eod6.com'
+    - '+.dns9676185.com'
 
 {% if local.clash.new_field_name == "true" %}
 proxies: ~
