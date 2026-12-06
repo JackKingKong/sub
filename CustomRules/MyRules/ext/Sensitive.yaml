@@ -1,11 +1,18 @@
 payload:
-# 走魅影的网站
+# 敏感网站
   - DOMAIN-SUFFIX,voachinese.com
   - DOMAIN-SUFFIX,voanews.com
+  - DOMAIN-SUFFIX,rfa.org
   - DOMAIN-SUFFIX,pincong.rocks
   - DOMAIN-SUFFIX,chinadigitaltimes.net
-  - DOMAIN-SUFFIX,dw.com
-  - DOMAIN-SUFFIX,reddit.com
   - DOMAIN-SUFFIX,epochtimes.com
+  - DOMAIN-SUFFIX,ntdtv.com
+  - DOMAIN-SUFFIX,secretchina.com
+  - DOMAIN-SUFFIX,wujieliulan.com
+  - DOMAIN-SUFFIX,dongtaiwang.com
+  - DOMAIN-SUFFIX,epochweekly.com
 
+# 其他
+  #- DOMAIN-SUFFIX,dw.com
+  #- DOMAIN-SUFFIX,reddit.com
   
