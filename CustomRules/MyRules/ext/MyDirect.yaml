@@ -13,6 +13,9 @@ payload:
   - DOMAIN,sub.ssr.sh
   - DOMAIN,sub.ssr.sx
   - DOMAIN,cdn.primehelix.co
+  - DOMAIN-SUFFIX,tagss.pro
+  - DOMAIN-SUFFIX,tagweb.vip
+  - DOMAIN-SUFFIX,tagxx.vip
 # ClawCloud HK VPS
 #  - DOMAIN,hk.cjcj.eu.org
 #  - DOMAIN,hkup.cjcj.eu.org
