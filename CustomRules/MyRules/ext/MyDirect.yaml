@@ -15,6 +15,7 @@ payload:
   - DOMAIN,cdn.primehelix.co
   - DOMAIN-SUFFIX,tagweb.vip
   - DOMAIN-SUFFIX,tagxx.vip
+  - DOMAIN-SUFFIX,tagss14.pro
 # ClawCloud HK VPS
 #  - DOMAIN,hk.cjcj.eu.org
 #  - DOMAIN,hkup.cjcj.eu.org
