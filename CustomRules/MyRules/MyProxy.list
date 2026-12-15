@@ -1,4 +1,4 @@
-# ×¡Õ¬IP´úÀí
+# IP Proxy
 DOMAIN-SUFFIX,proxy302.com
 DOMAIN-SUFFIX,iproyal.com
 DOMAIN-SUFFIX,smartproxy.com
@@ -11,5 +11,7 @@ DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,github.dev
-#cloudflare
+# Cloudflare Dash
 DOMAIN,dash.cloudflare.com
+# RDVCC
+DOMAIN-SUFFIX,rdvcc.com
