@@ -2,8 +2,6 @@
 DOMAIN-SUFFIX,proxy302.com
 DOMAIN-SUFFIX,iproyal.com
 DOMAIN-SUFFIX,smartproxy.com
-# ±ª«Ω”Ú√˚
-#DOMAIN-SUFFIX,subsite.cloudns.ch
 # Samsung
 DOMAIN-SUFFIX,samsung.com
 DOMAIN-SUFFIX,samsungcloud.com
@@ -13,4 +11,5 @@ DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,github.dev
-
+#cloudflare
+DOMAIN,dash.cloudflare.com

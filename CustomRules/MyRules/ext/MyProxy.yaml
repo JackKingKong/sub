@@ -14,3 +14,6 @@ payload:
   - DOMAIN-SUFFIX,githubassets.com
   - DOMAIN-SUFFIX,github.dev
   
+#cloudflare
+  - DOMAIN,dash.cloudflare.com
+  
