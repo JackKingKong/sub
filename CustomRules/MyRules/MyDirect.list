@@ -1,6 +1,6 @@
 # Subscribe Updates 
 #DOMAIN,warehouse.parkson-market.org
-#,huaikhwang.central-world.org
+#DOMAIN,huaikhwang.central-world.org
 #DOMAIN,link.nobodys.uk
 #DOMAIN,ratchada.terminal69.win
 #DOMAIN-SUFFIX,kyapi.xyz
@@ -15,6 +15,7 @@ DOMAIN,cdn.primehelix.co
 DOMAIN-SUFFIX,tagweb.vip
 DOMAIN-SUFFIX,tagxx.vip
 DOMAIN-SUFFIX,tagss14.pro
+DOMAIN,ratchada.terminal69.win
 # ClawCloud HK VPS
 #DOMAIN,hk.cjcj.eu.org
 #DOMAIN,hkup.cjcj.eu.org
@@ -31,7 +32,7 @@ DOMAIN,akkodh.aufa.eu.org
 DOMAIN,akkosj.kcfc.dpdns.org
 IP-CIDR,38.59.242.75/32,no-resolve
 # VPS SJ VPS
-IP-CIDR,146.19.116.46/32,no-resolve
+#IP-CIDR,146.19.116.46/32,no-resolve
 # Ali VPS
 DOMAIN-SUFFIX,jhgxwl.cn
 IP-CIDR,101.37.27.41/32,no-resolve
